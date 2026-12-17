@@ -10,22 +10,22 @@ options:
 - version: '26'
   default: true
   eol: '2029-04-30T00:00:00+00:00'
-  tag: 26-r17
-  digest: sha256:f403e4fb154ffa084d3473a7fd0033af0b4b180b66502b7f452dc4049be32a6a
-  devTag: 26-dev-r17
-  devDigest: sha256:c0221469f7cd9f820b4bd7f20898f1bdeb06a199dd86d927d5fc98ec1165565b
+  tag: 26-r18
+  digest: sha256:ccc049436a1bfef99312338c1d7556897dece1094c494755f2454277dbc7f55f
+  devTag: 26-dev-r18
+  devDigest: sha256:128dcc899a9cb689b5ab35d1c7eeb13aafe9c9dc02103ba37b706e482e49bb67
 - version: '24'
   eol: '2028-04-30T00:00:00+00:00'
-  tag: 24-r17
-  digest: sha256:20f4c84d0417a509c21b8046ba93121978621570c5979fc0c9d1d95463a2640b
-  devTag: 24-dev-r17
-  devDigest: sha256:49634f35d7da550df97c8fa386a70d72822171486ffde95777e62ca5b0197dec
+  tag: 24-r18
+  digest: sha256:92e99b3c3f4901278c4a428c40a013e782573eda9d60d93a3271f9938f2c888f
+  devTag: 24-dev-r18
+  devDigest: sha256:ea5e22d2e35d8f9c0253e2d93c9d1dc98725f44baed99ae3ee41df28d9106ede
 - version: '22'
   eol: '2027-04-30T00:00:00+00:00'
-  tag: 22-r17
-  digest: sha256:4eff3fa2a32a872e78135860919c01e8638d8f70f4753dbef2050761b44ce3cb
-  devTag: 22-dev-r17
-  devDigest: sha256:78ff9be01cb5da5bfb01cc046a8a2d328a734b13171198099efdc9902bb1e0f5
+  tag: 22-r18
+  digest: sha256:5da88f693ce5c5d0f6b25cdc113e3ce061edd28601d3ac9bc4294390f5b073b3
+  devTag: 22-dev-r18
+  devDigest: sha256:8db739a315b2529a10bc424f8f68651fc95235961af56d9bf6927fd8f2ee186f
 endpoints:
 - name: node
   ports:
